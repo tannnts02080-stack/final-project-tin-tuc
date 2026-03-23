@@ -1,0 +1,31 @@
+# Thư mục build của Eclipse/Maven
+target/
+build/
+bin/
+test-output/
+
+# File thiết lập Eclipse
+.settings/
+.project
+.classpath
+
+# File nén và file class
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Bỏ qua logs của hệ thống
+*.log
+
+# Bỏ qua thư mục IDE khác
+.idea/
+*.iml
+.vscode/
+
+# File tạm của hệ điều hành
+.DS_Store
+Thumbs.db
